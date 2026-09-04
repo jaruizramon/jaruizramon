@@ -6,16 +6,13 @@ automation, and device integration.
 
 ## What I'm building
 
-- **GotatoQwen** — Slices a 27B-class LLM into stack-aware SLMs that run on
-  "potato" hardware. Go deterministic core (no GC) routing an API-tier 27B to a
-  local fleet of 2–4B generalists plus per-project LoRA experts baked in-session.
-  The name is the architecture: **Go** + Qwen + potato PCs.
+- **expert-fleet** — Slices a 27B-class LLM into stack-aware SLMs that run on
+  "potato" hardware. Deterministic Go core (no GC) routing an API-tier 27B to a
+  fleet of 2–4B generalists plus per-project LoRA experts baked in-session.
 - **LocalModelGen** — Go-orchestrated image-to-3D pipeline (TRELLIS) on an 8 GB
   GPU, with VRAM-aware chunked inference and a supervised worker.
 - **GoStreamliner** — Applies repeated Android device actions from test-case
   data to streamline QA workflows. Go.
-- **traspatio-main** — Restaurant booking system (Go backend + vanilla JS
-  frontend) replacing a third-party subscription.
 - **wiz-bulb-automator** — Automation for Wiz smart bulbs, Go.
 
 ## Interests
