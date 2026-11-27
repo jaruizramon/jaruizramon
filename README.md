@@ -4,6 +4,8 @@ Software Engineer focused on Go and systems-level engineering. I build
 end-to-end systems: backend orchestration, LLM inference pipelines, test
 automation, and device integration.
 
+Developed and deployed: https://rabidspider.com/poopwars (private repo)
+
 ## What I'm building
 
 - **expert-fleet** — Slices a 27B-class LLM into stack-aware SLMs that run on
